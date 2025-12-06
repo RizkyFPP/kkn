@@ -40,10 +40,19 @@
       <div
         class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
       >
-        <div class="text-3xl font-extrabold text-[#193F36] tracking-wide">
-          KEL. MARGAHAYU RW 012
-        </div>
+        <!-- LOGO + NAMA -->
+        <a href="index.html" class="flex items-center gap-3">
+          <img
+            src="assets/img/logo.png"
+            class="w-32 h-16 object-contain"
+            alt="Logo RW 012"
+          />
+          <!-- <span class="text-3xl font-extrabold text-[#193F36] tracking-wide">
+            KEL. MARGAHAYU RW 012
+          </span> -->
+        </a>
 
+        <!-- MENU DESKTOP -->
         <nav class="hidden md:flex gap-10 text-lg font-medium">
           <a href="index.html" class="hover:text-[#C17F3D] transition"
             >Beranda</a
@@ -57,6 +66,7 @@
           >
         </nav>
 
+        <!-- MOBILE BUTTON -->
         <button
           class="md:hidden text-3xl"
           onclick="mobileMenu.classList.toggle('hidden')"
@@ -65,13 +75,14 @@
         </button>
       </div>
 
+      <!-- MENU MOBILE -->
       <div
         id="mobileMenu"
         class="hidden md:hidden px-6 pb-4 flex flex-col gap-4 bg-white"
       >
         <a href="index.html">Beranda</a>
         <a href="tentang.html">Tentang</a>
-        <a href="galeri.html">Galeri</a>
+        <a href="galeri.html" class="font-semibold text-[#C17F3D]">Galeri</a>
         <a href="kontak.html">Kontak</a>
       </div>
     </header>
@@ -377,7 +388,7 @@
     <footer
       class="text-center py-6 bg-[#F8F5F0] text-[#4b5f51] border-t border-[#e6dfd7]"
     >
-      © 2025 Kelurahan Margahayu RW 012 • Semua Hak Dilindungi
+      © 2025 Kel. Margahayu RW 012 • Semua Hak Dilindungi
     </footer>
 
     <!-- SCRIPT LIGHTBOX -->

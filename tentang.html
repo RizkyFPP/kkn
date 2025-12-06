@@ -73,29 +73,36 @@
     <!-- NAVBAR -->
     <header
       id="navbar"
-      class="fixed w-full top-0 left-0 z-50 py-4 transition-all duration-500"
+      class="fixed w-full top-0 left-0 z-50 py-4 transition-all duration-500 bg-white/30 backdrop-blur-xl"
     >
       <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
-        <a
-          href="index.html"
-          class="text-3xl font-extrabold text-[#193F36] tracking-wide"
-        >
-          KEL. MARGAHAYU RW 012
+        <!-- LOGO + NAMA -->
+        <a href="index.html" class="flex items-center gap-3">
+          <img
+            src="assets/img/logo.png"
+            class="w-32 h-16 object-contain"
+            alt="Logo RW 012"
+          />
+          <!-- <span class="text-3xl font-extrabold text-[#193F36] tracking-wide">
+            KEL. MARGAHAYU RW 012
+          </span> -->
         </a>
 
+        <!-- MENU DESKTOP -->
         <nav class="hidden md:flex gap-10 text-lg font-medium">
-          <a href="index.html" class="hover:text-[#C17F3D] transition"
-            >Beranda</a
-          >
-          <a href="tentang.html" class="text-[#C17F3D] font-bold">Tentang</a>
-          <a href="galeri.html" class="hover:text-[#C17F3D] transition"
-            >Galeri</a
-          >
-          <a href="index.html#kontak" class="hover:text-[#C17F3D] transition"
-            >Kontak</a
-          >
+          <a href="index.html" class="hover:text-[#C17F3D] transition">
+            Beranda
+          </a>
+          <a href="tentang.html" class="text-[#C17F3D] font-bold"> Tentang </a>
+          <a href="galeri.html" class="hover:text-[#C17F3D] transition">
+            Galeri
+          </a>
+          <a href="index.html#kontak" class="hover:text-[#C17F3D] transition">
+            Kontak
+          </a>
         </nav>
 
+        <!-- MENU MOBILE BUTTON -->
         <button
           class="md:hidden text-3xl"
           onclick="mobileMenu.classList.toggle('hidden')"
@@ -104,6 +111,7 @@
         </button>
       </div>
 
+      <!-- MENU MOBILE -->
       <div
         id="mobileMenu"
         class="hidden md:hidden px-6 pb-4 flex flex-col gap-4 bg-white border-t"
@@ -343,7 +351,7 @@
 
       <!-- FOOTER -->
       <footer class="text-center py-10 bg-white text-[#4b5f51] border-t">
-        © 2025 Kelurahan Margahayu RW 012 • Semua Hak Dilindungi
+        © 2025 Kel. Margahayu RW 012 • Semua Hak Dilindungi
       </footer>
     </main>
 
