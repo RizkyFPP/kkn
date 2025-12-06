@@ -3,7 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tentang Desa</title>
+    <title>Tentang</title>
+
+    <!-- GOOGLE FONT -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- TAILWIND -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -11,54 +17,83 @@
     <!-- AOS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
 
-    <!-- FONT AWESOME -->
+    <!-- ICON -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css"
     />
 
     <style>
-      .float-card {
-        transition: all 0.35s ease;
-      }
-      .float-card:hover {
-        transform: translateY(-10px) scale(1.03);
-        box-shadow: 0 25px 45px rgba(0, 0, 0, 0.18);
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f8f5f0;
+        color: #1f2a23;
       }
 
       .nav-scrolled {
-        background: rgba(255, 255, 255, 0.9);
+        background: rgba(255, 255, 255, 0.85);
         backdrop-filter: blur(20px);
-        border-bottom: 1px solid #e5e5e5;
+        border-bottom: 1px solid #e2e8f0;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      }
+
+      .title-bar::before {
+        content: "";
+        display: block;
+        width: 60px;
+        height: 4px;
+        background: #c17f3d;
+        border-radius: 10px;
+        margin-bottom: 12px;
+      }
+
+      .soft-card {
+        background: white;
+        border: 1px solid #e9e2d7;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.04);
+        transition: 0.3s ease;
+      }
+
+      .soft-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+      }
+
+      .table-modern tr:nth-child(even) {
+        background: #f3ebdf;
+      }
+      .table-modern tr:hover {
+        background: #ede3d5;
+        transition: 0.2s;
       }
     </style>
   </head>
 
-  <body class="bg-[#FAF7F3] text-[#1F2A23] scroll-smooth">
+  <body class="scroll-smooth">
     <!-- NAVBAR -->
     <header
       id="navbar"
       class="fixed w-full top-0 left-0 z-50 py-4 transition-all duration-500"
     >
-      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
         <a
           href="index.html"
           class="text-3xl font-extrabold text-[#193F36] tracking-wide"
         >
-          DESA
+          KEL. MARGAHAYU RW 012
         </a>
 
         <nav class="hidden md:flex gap-10 text-lg font-medium">
           <a href="index.html" class="hover:text-[#C17F3D] transition"
             >Beranda</a
           >
-          <a href="tentang.html" class="text-[#C17F3D] font-semibold"
-            >Tentang</a
-          >
+          <a href="tentang.html" class="text-[#C17F3D] font-bold">Tentang</a>
           <a href="galeri.html" class="hover:text-[#C17F3D] transition"
             >Galeri</a
           >
-          <a href="#kontak" class="hover:text-[#C17F3D] transition">Kontak</a>
+          <a href="index.html#kontak" class="hover:text-[#C17F3D] transition"
+            >Kontak</a
+          >
         </nav>
 
         <button
@@ -76,100 +111,89 @@
         <a href="index.html">Beranda</a>
         <a href="tentang.html" class="font-semibold text-[#C17F3D]">Tentang</a>
         <a href="galeri.html">Galeri</a>
-        <a href="#kontak">Kontak</a>
+        <a href="index.html#kontak">Kontak</a>
       </div>
     </header>
 
     <main class="pt-24">
       <!-- HERO -->
       <section
-        class="relative w-full h-[55vh] md:h-[70vh] bg-cover bg-center overflow-hidden"
-        style="background-image: url('assets/img/hero.jpg')"
+        class="relative w-full h-[65vh] bg-cover bg-center rounded-b-[30px]"
+        style="background-image: url('assets/img/galeri8.jpg')"
       >
         <div
-          class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-transparent"
+          class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/20 rounded-b-[30px]"
         ></div>
 
         <div
-          class="relative flex flex-col items-center justify-center h-full text-white px-6 text-center"
+          class="relative flex flex-col items-center justify-center h-full text-center px-6"
         >
-          <h1
-            class="text-4xl md:text-6xl font-extrabold drop-shadow-2xl"
-            data-aos="fade-up"
+          <div
+            class="soft-card p-10 rounded-2xl bg-white/20 backdrop-blur-xl border border-white/30 max-w-2xl"
+            data-aos="zoom-in"
           >
-            Tentang Desa Kami
-          </h1>
-          <p
-            class="mt-4 text-lg md:text-xl text-white/90 max-w-2xl"
-            data-aos="fade-up"
-            data-aos-delay="250"
-          >
-            Mengenal lebih dekat visi, misi, struktur organisasi, budaya, dan
-            kehidupan masyarakat desa.
-          </p>
+            <h1
+              class="text-5xl md:text-6xl font-extrabold text-white leading-tight"
+            >
+              Tentang Kel. Margahayu RW 012
+            </h1>
+
+            <p class="mt-4 text-white/85 text-lg md:text-xl leading-relaxed">
+              Informasi lengkap mengenai visi & misi, pengurus, dan data
+              kependudukan RW 012.
+            </p>
+          </div>
         </div>
       </section>
 
       <!-- VISI MISI -->
-      <section class="max-w-7xl mx-auto px-6 py-24">
+      <section class="max-w-6xl mx-auto px-6 py-20">
         <h2
-          class="text-4xl font-extrabold text-[#193F36] mb-12"
-          data-aos="fade-right"
+          class="text-4xl font-extrabold text-[#193F36] title-bar mb-12"
+          data-aos="fade-left"
         >
-          Visi & Misi Desa
+          Visi & Misi
         </h2>
 
         <div class="grid md:grid-cols-2 gap-12">
           <!-- VISI -->
-          <div
-            class="bg-white rounded-3xl shadow-lg p-10 border float-card"
-            data-aos="fade-up"
-          >
-            <h3
-              class="text-3xl font-bold text-[#C17F3D] mb-4 flex items-center gap-3"
-            >
+          <div class="soft-card p-10 rounded-2xl" data-aos="fade-up">
+            <h3 class="text-3xl font-bold text-[#C17F3D] mb-3">
               <i class="fa-solid fa-bullseye"></i> Visi
             </h3>
-
-            <p class="text-lg text-[#4b5f51] leading-relaxed">
-              “Mewujudkan desa yang maju, mandiri, sejahtera, serta menjaga
-              kelestarian budaya dan alam demi terciptanya kehidupan masyarakat
-              harmonis dan berkelanjutan.”
+            <p class="text-[#4b5f51] text-lg leading-relaxed">
+              “Terwujudnya Lingkungan Kampung Rawa Semut (RW 12) yang Bersih,
+              Aman, dan Nyaman.”
             </p>
           </div>
 
           <!-- MISI -->
           <div
-            class="bg-white rounded-3xl shadow-lg p-10 border float-card"
+            class="soft-card p-10 rounded-2xl"
             data-aos="fade-up"
-            data-aos-delay="200"
+            data-aos-delay="150"
           >
-            <h3
-              class="text-3xl font-bold text-[#C17F3D] mb-4 flex items-center gap-3"
-            >
+            <h3 class="text-3xl font-bold text-[#C17F3D] mb-3">
               <i class="fa-solid fa-list-check"></i> Misi
             </h3>
 
-            <ul class="space-y-4 text-[#4b5f51] text-lg">
-              <li class="flex gap-3">
-                <i class="fa-solid fa-check text-[#C17F3D] mt-1"></i>
-                Meningkatkan kualitas pendidikan & kesehatan.
+            <ul class="space-y-3 text-[#4b5f51] text-lg">
+              <li>1. Mewujudkan Kebersihan Lingkungan</li>
+              <li>
+                Menciptakan lingkungan RW 12 yang bebas dari sampah, meliputi
+                kebersihan saluran air (drainase), jalan lingkungan, serta
+                sarana umum lainnya.
               </li>
-              <li class="flex gap-3">
-                <i class="fa-solid fa-check text-[#C17F3D] mt-1"></i>
-                Mengembangkan potensi UMKM & pertanian.
+              <li>2. Menjaga Keamanan dan Kerukunan</li>
+              <li>
+                Menciptakan suasana lingkungan yang kondusif, aman, dan harmonis
+                untuk mencegah terjadinya konflik antarwarga.
               </li>
-              <li class="flex gap-3">
-                <i class="fa-solid fa-check text-[#C17F3D] mt-1"></i>
-                Melestarikan budaya dan tradisi lokal.
-              </li>
-              <li class="flex gap-3">
-                <i class="fa-solid fa-check text-[#C17F3D] mt-1"></i>
-                Meningkatkan pelayanan publik digital.
-              </li>
-              <li class="flex gap-3">
-                <i class="fa-solid fa-check text-[#C17F3D] mt-1"></i> Membangun
-                desa berwawasan lingkungan.
+              <li>3. Meningkatkan Kualitas Infrastruktur</li>
+              <li>
+                Menghadirkan kenyamanan warga melalui penataan infrastruktur
+                yang rapi (jalan, saluran air, kantor RW, dan gapura) dengan
+                mengoptimalkan bantuan pemerintah daerah (APBD Kota Bekasi).
               </li>
             </ul>
           </div>
@@ -177,135 +201,160 @@
       </section>
 
       <!-- STRUKTUR ORGANISASI -->
-      <section class="bg-[#EFE9E2] py-24">
-        <div class="max-w-7xl mx-auto px-6">
-          <h2
-            class="text-4xl font-extrabold text-[#193F36] mb-14"
-            data-aos="fade-right"
-          >
-            Struktur Organisasi Desa
+      <section class="py-20 bg-[#F3EBDF]">
+        <div class="max-w-6xl mx-auto px-6">
+          <h2 class="text-4xl font-extrabold text-[#193F36] title-bar mb-14">
+            Struktur Organisasi
           </h2>
 
-          <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
-            <!-- CARD 1 -->
-            <div
-              class="bg-white p-8 rounded-3xl shadow-xl text-center border float-card"
-              data-aos="zoom-in"
-              data-aos-delay="0"
-            >
-              <div
-                class="w-32 h-32 mx-auto overflow-hidden rounded-full shadow-lg mb-5"
-              >
-                <img
-                  src="assets/img/users_icon.jpg"
-                  class="w-full h-full object-cover"
-                />
-              </div>
-
-              <h4 class="text-2xl font-bold text-[#193F36]">Kepala Desa</h4>
-              <p class="text-[#4b5f51] mt-3">
-                Pemimpin penggerak pembangunan desa.
-              </p>
+          <div class="grid md:grid-cols-3 gap-10" data-aos="fade-up">
+            <div class="soft-card text-center p-10 rounded-2xl">
+              <img
+                src="assets/img/users_icon.jpg"
+                class="w-24 h-24 mx-auto rounded-full mb-4 shadow-md border"
+              />
+              <h3 class="text-xl font-bold text-[#193F36]">Ketua RW</h3>
+              <p class="text-[#4b5f51]">Endang Luky, S.E</p>
             </div>
 
-            <!-- CARD 2 -->
-            <div
-              class="bg-white p-8 rounded-3xl shadow-xl text-center border float-card"
-              data-aos="zoom-in"
-              data-aos-delay="150"
-            >
-              <div
-                class="w-32 h-32 mx-auto overflow-hidden rounded-full shadow-lg mb-5"
-              >
-                <img
-                  src="assets/img/users_icon.jpg"
-                  class="w-full h-full object-cover"
-                />
-              </div>
-
-              <h4 class="text-2xl font-bold text-[#193F36]">Sekretaris Desa</h4>
-              <p class="text-[#4b5f51] mt-3">
-                Pengelola administrasi dan pelayanan publik.
-              </p>
+            <div class="soft-card text-center p-10 rounded-2xl">
+              <img
+                src="assets/img/users_icon.jpg"
+                class="w-24 h-24 mx-auto rounded-full mb-4 shadow-md border"
+              />
+              <h3 class="text-xl font-bold text-[#193F36]">Sekretaris</h3>
+              <p class="text-[#4b5f51]">Budi Raharjo</p>
             </div>
 
-            <!-- CARD 3 -->
-            <div
-              class="bg-white p-8 rounded-3xl shadow-xl text-center border float-card"
-              data-aos="zoom-in"
-              data-aos-delay="300"
-            >
-              <div
-                class="w-32 h-32 mx-auto overflow-hidden rounded-full shadow-lg mb-5"
-              >
-                <img
-                  src="assets/img/users_icon.jpg"
-                  class="w-full h-full object-cover"
-                />
-              </div>
+            <div class="soft-card text-center p-10 rounded-2xl">
+              <img
+                src="assets/img/users_icon.jpg"
+                class="w-24 h-24 mx-auto rounded-full mb-4 shadow-md border"
+              />
+              <h3 class="text-xl font-bold text-[#193F36]">Bendahara</h3>
+              <p class="text-[#4b5f51]">Amsyar</p>
+            </div>
+          </div>
 
-              <h4 class="text-2xl font-bold text-[#193F36]">Perangkat Desa</h4>
-              <p class="text-[#4b5f51] mt-3">
-                Pendukung operasional dan pelayanan harian.
-              </p>
+          <!-- LIST RT -->
+          <h3 class="text-3xl font-bold text-[#193F3E] mt-20 mb-10">
+            Pengurus RT
+          </h3>
+
+          <div class="grid md:grid-cols-3 gap-10" data-aos="fade-up">
+            <div class="soft-card p-10 text-center rounded-2xl">
+              <img
+                src="assets/img/users_icon.jpg"
+                class="w-20 h-20 mx-auto rounded-full mb-3 shadow-md border"
+              />
+              <h4 class="font-bold text-lg text-[#193F36]">RT 001</h4>
+              <p class="text-[#4b5f51]">Muhammad Syarif</p>
+            </div>
+
+            <div class="soft-card p-10 text-center rounded-2xl">
+              <img
+                src="assets/img/users_icon.jpg"
+                class="w-20 h-20 mx-auto rounded-full mb-3 shadow-md border"
+              />
+              <h4 class="font-bold text-lg text-[#193F36]">RT 002</h4>
+              <p class="text-[#4b5f51]">Darna</p>
+            </div>
+
+            <div class="soft-card p-10 text-center rounded-2xl">
+              <img
+                src="assets/img/users_icon.jpg"
+                class="w-20 h-20 mx-auto rounded-full mb-3 shadow-md border"
+              />
+              <h4 class="font-bold text-lg text-[#193F36]">RT 003</h4>
+              <p class="text-[#4b5f51]">Fitri Yadi</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- BUDAYA & KEHIDUPAN -->
-      <section class="max-w-7xl mx-auto px-6 py-24">
-        <h2
-          class="text-4xl font-extrabold text-[#193F36] mb-12"
-          data-aos="fade-right"
-        >
-          Kehidupan Desa & Budaya Lokal
+      <!-- TABEL -->
+      <section class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="text-4xl font-extrabold text-[#193F36] title-bar mb-8">
+          Jumlah Data Warga
         </h2>
 
-        <div class="grid md:grid-cols-2 gap-16 items-center">
-          <div data-aos="fade-right">
-            <p class="text-lg text-[#4b5f51] leading-relaxed">
-              Desa kami memiliki kekayaan budaya yang dijaga turun-temurun.
-              Upacara adat, pentas seni, hingga kegiatan gotong royong menjadi
-              bagian dari identitas masyarakat yang rukun dan penuh kebersamaan.
-            </p>
+        <div
+          class="overflow-x-auto shadow-xl rounded-2xl border bg-white"
+          data-aos="zoom-in"
+        >
+          <table class="w-full text-left table-modern text-[15px]">
+            <thead class="bg-[#EADCC8] text-[#193F36] font-semibold">
+              <tr>
+                <th class="p-4">Kelompok Usia</th>
+                <th class="p-4">Total</th>
+                <th class="p-4">RT001</th>
+                <th class="p-4">RT002</th>
+                <th class="p-4">RT003</th>
+              </tr>
+            </thead>
 
-            <p class="text-lg text-[#4b5f51] mt-5 leading-relaxed">
-              Keindahan alam seperti sawah hijau, sungai jernih, dan udara segar
-              menjadikan desa ini tempat favorit bagi wisatawan maupun penduduk
-              yang mencari ketenangan.
-            </p>
-          </div>
-
-          <div data-aos="fade-left">
-            <img
-              src="assets/img/galeri2.jpg"
-              class="rounded-3xl shadow-2xl h-96 w-full object-cover float-card"
-            />
-          </div>
+            <tbody>
+              <tr>
+                <td class="p-4 font-semibold">Manula</td>
+                <td class="p-4">203</td>
+                <td class="p-4">69</td>
+                <td class="p-4">45</td>
+                <td class="p-4">86</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-semibold">Dewasa</td>
+                <td class="p-4">1090</td>
+                <td class="p-4">335</td>
+                <td class="p-4">295</td>
+                <td class="p-4">418</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-semibold">Pemuda</td>
+                <td class="p-4">81</td>
+                <td class="p-4">25</td>
+                <td class="p-4">23</td>
+                <td class="p-4">31</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-semibold">Anak-anak</td>
+                <td class="p-4">293</td>
+                <td class="p-4">71</td>
+                <td class="p-4">99</td>
+                <td class="p-4">115</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-semibold">Balita</td>
+                <td class="p-4">46</td>
+                <td class="p-4">4</td>
+                <td class="p-4">17</td>
+                <td class="p-4">23</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-semibold">Total</td>
+                <td class="p-4">1713</td>
+                <td class="p-4">504</td>
+                <td class="p-4">479</td>
+                <td class="p-4">673</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <!-- FOOTER -->
-      <footer
-        class="text-center py-8 bg-[#FAF7F3] text-[#4b5f51] border-t border-[#e6dfd7]"
-      >
-        © 2025 Desa • Semua Hak Dilindungi
+      <footer class="text-center py-10 bg-white text-[#4b5f51] border-t">
+        © 2025 Kelurahan Margahayu RW 012 • Semua Hak Dilindungi
       </footer>
     </main>
 
     <!-- AOS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-      AOS.init({
-        once: true,
-        duration: 900,
-        easing: "ease-out-quart",
-      });
+      AOS.init({ duration: 900, once: true });
 
       const nav = document.getElementById("navbar");
       window.addEventListener("scroll", () => {
-        if (window.scrollY > 20) nav.classList.add("nav-scrolled");
+        if (window.scrollY > 10) nav.classList.add("nav-scrolled");
         else nav.classList.remove("nav-scrolled");
       });
     </script>
