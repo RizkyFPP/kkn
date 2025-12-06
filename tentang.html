@@ -72,34 +72,46 @@
   <body class="scroll-smooth">
     <!-- NAVBAR -->
     <header
-      id="navbar"
-      class="fixed w-full top-0 left-0 z-50 py-4 transition-all duration-500 bg-white/30 backdrop-blur-xl"
+      class="fixed w-full top-0 left-0 z-50 bg-white/50 backdrop-blur-xl shadow-sm border-b border-[#d6d0c9] transition-all duration-500"
     >
-      <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
-        <!-- LOGO + NAMA -->
-        <a href="index.html" class="flex items-center gap-3">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <!-- LOGO -->
+        <div class="flex items-center gap-3">
           <img
             src="assets/img/logo.png"
             class="w-32 h-16 object-contain"
-            alt="Logo RW 012"
+            alt="Logo Bekasi"
           />
+
           <!-- <span class="text-3xl font-extrabold text-[#193F36] tracking-wide">
             KEL. MARGAHAYU RW 012
           </span> -->
-        </a>
+        </div>
 
         <!-- MENU DESKTOP -->
         <nav class="hidden md:flex gap-10 text-lg font-medium">
-          <a href="index.html" class="hover:text-[#C17F3D] transition">
-            Beranda
-          </a>
-          <a href="tentang.html" class="text-[#C17F3D] font-bold"> Tentang </a>
-          <a href="galeri.html" class="hover:text-[#C17F3D] transition">
-            Galeri
-          </a>
-          <a href="index.html#kontak" class="hover:text-[#C17F3D] transition">
-            Kontak
-          </a>
+          <a
+            href="index.html"
+            class="hover:text-[#C17F3D] transition-all duration-300"
+            >Beranda</a
+          >
+          <a
+            href="tentang.html"
+            class="hover:text-[#C17F3D] transition-all duration-300"
+            >Tentang</a
+          >
+          <a
+            href="galeri.html"
+            class="hover:text-[#C17F3D] transition-all duration-300"
+            >Galeri</a
+          >
+          <a
+            href="kontak.html"
+            class="hover:text-[#C17F3D] transition-all duration-300"
+            >Kontak</a
+          >
         </nav>
 
         <!-- MENU MOBILE BUTTON -->
@@ -107,19 +119,19 @@
           class="md:hidden text-3xl"
           onclick="mobileMenu.classList.toggle('hidden')"
         >
-          <i class="fa-solid fa-bars"></i>
+          ☰
         </button>
       </div>
 
       <!-- MENU MOBILE -->
       <div
         id="mobileMenu"
-        class="hidden md:hidden px-6 pb-4 flex flex-col gap-4 bg-white border-t"
+        class="hidden md:hidden px-6 pb-4 flex flex-col gap-4 bg-white"
       >
         <a href="index.html">Beranda</a>
-        <a href="tentang.html" class="font-semibold text-[#C17F3D]">Tentang</a>
+        <a href="tentang.html">Tentang</a>
         <a href="galeri.html">Galeri</a>
-        <a href="index.html#kontak">Kontak</a>
+        <a href="kontak.html">Kontak</a>
       </div>
     </header>
 
